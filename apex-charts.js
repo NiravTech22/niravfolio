@@ -36,19 +36,19 @@
   }
 
   function price(box) {
-    const all = D.mid.concat(D.fills.map(a => a[1])), f = frame(box, box.clientWidth < 500 ? 230 : 280, Math.min(...all) - 1.5, Math.max(...all) + 1.5, 4, 34);
+    const all = D.mid.concat(D.fills.map(a => a[1])), f = frame(box, 200, Math.min(...all) - 1.5, Math.max(...all) + 1.5, 4, 34);
     el(f.s, 'path', { d: path(f, D.mid), class: 'price' });
     D.fills.forEach(a => { const x = f.x(a[0]), y = f.y(a[1]), k = a[2] > 0 ? 1 : -1; el(f.s, 'path', { d: `M${x} ${y - 5.5 * k}L${x + 5.5} ${y + 4.5 * k}H${x - 5.5}Z`, class: k > 0 ? 'buy' : 'sell' }); });
     hover(box, f, D.mid, i => `${i}s \u00b7 price ${sign(D.mid[i])} \u00b7 holding ${sign(D.inv[i], 0)} \u00b7 profit ${sign(D.pnl[i])}`);
   }
   function range(box) {
-    const v = D.runs.flat(), f = frame(box, 230, Math.min(...v) - 3, Math.max(...v) + 3, 20, 34);
+    const v = D.runs.flat(), f = frame(box, 200, Math.min(...v) - 3, Math.max(...v) + 3, 20, 34);
     D.runs.forEach(r => el(f.s, 'path', { d: path(f, r), class: 'run' }));
     el(f.s, 'path', { d: path(f, D.avg), class: 'avg' });
     hover(box, f, D.avg, i => { const a = D.runs.map(r => r[i]); return `${i}s \u00b7 average ${sign(D.avg[i])} \u00b7 range ${sign(Math.min(...a))} to ${sign(Math.max(...a))}`; });
   }
   function markets(box) {
-    const w = box.clientWidth, rh = 34, l = 82, r = 52, lo = Math.min(0, ...D.markets.map(m => m[1])), hi = Math.max(...D.markets.map(m => m[1]));
+    const w = box.clientWidth, rh = 32, l = 74, r = 46, lo = Math.min(0, ...D.markets.map(m => m[1])), hi = Math.max(...D.markets.map(m => m[1]));
     box.textContent = '';
     const s = el(box, 'svg', { width: w, height: rh * D.markets.length + 8, role: 'img', 'aria-label': box.dataset.label });
     const x = v => l + r + (v - lo) / (hi - lo) * (w - l - 2 * r), z = x(0);

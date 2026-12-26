@@ -60,11 +60,17 @@
 </div>
 <h3>Jenga Safety Gate</h3>
 <p>Can uncertainty tell a robot when to stop? An SO-101 manipulation experiment testing a safety gate before a block is pulled.</p>
+<div class="media">
 <figure class="demo-figure">
 <video id="jenga-demo" src="jenga-block-pull.mp4" poster="jenga-block-pull-poster.jpg" width="640" height="480" autoplay muted loop playsinline controls preload="metadata" aria-label="Overhead view of a teleoperated SO-101 arm pulling a block from a Jenga tower and placing it on top."></video>
 <script>if(matchMedia('(prefers-reduced-motion: reduce)').matches){addEventListener('DOMContentLoaded',()=>document.querySelectorAll('video').forEach(v=>{v.autoplay=false;v.pause()}))}</script>
-<figcaption>My modified arm pulls a block and places it on top. Teleoperated, about 2× speed. Autonomous runs are next.</figcaption>
+<figcaption><strong>Real arm.</strong> Pulls a block and places it on top. Teleoperated, about 2× speed. Autonomous runs are next.</figcaption>
 </figure>
+<figure class="vision">
+<video src="jenga-vision-sim.mp4" poster="jenga-vision-sim-poster.jpg" width="960" height="480" autoplay muted loop playsinline preload="metadata" tabindex="0" onclick="this.paused?this.play():this.pause()" onkeydown="if(event.key==='Enter')this.click()" aria-label="Tap to play or pause. Side by side: a simulated camera view of a Jenga tower losing blocks, and the detector marking blocks green and gaps red."></video>
+<figcaption><strong>Vision, in simulation.</strong> Finds each block (green), gap (red) and the lean from the image alone. It read 20 of 20 simulated test towers correctly. Real cameras are next.</figcaption>
+</figure>
+</div>
 <ul class="tags" aria-label="Technologies">
 <li>Python</li>
 <li>LeRobot</li>
@@ -76,32 +82,23 @@
 <a href="https://github.com/NiravTech22/jenga-safety-gate">GitHub</a>
 </div>
 </div>
-<figure class="vision">
-<video src="jenga-vision-sim.mp4" poster="jenga-vision-sim-poster.jpg" width="960" height="480" autoplay muted loop playsinline preload="metadata" tabindex="0" onclick="this.paused?this.play():this.pause()" onkeydown="if(event.key==='Enter')this.click()" aria-label="Tap to play or pause. Side by side: a simulated camera view of a Jenga tower losing blocks, and the detector marking blocks green and gaps red."></video>
-<figcaption>
-<h4>Computer vision, in simulation</h4>
-<p>The detector finds every block, gap and lean angle from the camera image alone. Green is a block, red is a gap.</p>
-<p>It read 20 of 20 simulated test towers correctly. Real cameras are next.</p>
-</figcaption>
-</figure>
 </article>
-<article class="project-card studio-card" id="robo-studio">
+<article class="project-card studio-card robo" id="robo-studio">
 <div class="studio-intro">
 <div class="project-meta"><span>Commercial software / Built by me</span><span class="status">Robotics development</span></div>
 <h3>ROBO Studio</h3>
 <p class="studio-tagline">Build in simulation. Ship to your robot.</p>
 <p>ROBO Studio is the robotics software I build and sell. It lets engineers create and test custom workflows before deploying to physical hardware. It’s also the workspace I use to develop, test, and ship my own physical AI.</p>
+<a class="button" href="mailto:niravsawant22@gmail.com?subject=ROBO%20Studio%20demo">Request a demo</a>
 </div>
 <figure class="studio-figure">
 <a href="robo-studio.png" aria-label="Open full-size ROBO Studio screenshot"><img src="robo-studio.png" width="1912" height="954" loading="lazy" decoding="async" alt="ROBO Studio showing a robot arm digital twin, real and simulated camera feeds, a workflow pipeline, and simulation telemetry."></a>
-<figcaption>ROBO Studio: simulation, real camera feeds, and telemetry in one workspace. <a href="robo-studio.png">View full size</a></figcaption>
 </figure>
 <div class="studio-features">
 <div><h4>CAD to simulation</h4><p>Drag and drop CAD into a URDF workflow with automatic joint linkage definition. Spend less time preparing models and more time building.</p></div>
 <div><h4>Connect the physical world</h4><p>Map real-time camera footage directly into simulation, with advanced simulation data to inspect how your system behaves.</p></div>
 <div><h4>Test before deployment</h4><p>Build and test custom robotics workflows before shipping them to hardware, using the same software I use on my own robots.</p></div>
 </div>
-<div class="studio-footer"><p>Less setup between CAD, simulation, and hardware.</p><a class="button" href="mailto:niravsawant22@gmail.com?subject=ROBO%20Studio%20demo">Request a demo</a></div>
 </article>
 
 <article class="project-card feature-card" id="plant-waterer">
@@ -144,12 +141,12 @@
 <div><dt>Largest drop</dt><dd>24.1</dd></div>
 <div><dt>Average of 16 runs</dt><dd>+33.4</dd></div>
 </dl>
+<div class="charts">
 <figure class="chart">
 <figcaption><h4>One simulated session</h4><p>Price change over 64 seconds, with every trade.</p>
 <ul class="key"><li><i class="k-price"></i>Price</li><li><i class="k-buy"></i>Buy</li><li><i class="k-sell"></i>Sell</li></ul></figcaption>
 <div data-chart="price" data-label="Line chart of simulated price over 64 seconds, with 50 buy and sell trades marked. The session ended with a profit of 32.6 ticks."></div>
 </figure>
-<div class="chart-pair">
 <figure class="chart">
 <figcaption><h4>Range of outcomes</h4><p>Profit in 16 simulated calm markets.</p>
 <ul class="key"><li><i class="k-run"></i>Each run</li><li><i class="k-avg"></i>Average</li></ul></figcaption>
