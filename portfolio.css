@@ -219,10 +219,10 @@ h1,h2,h3,h4{
   object-fit:contain
 }
 .jenga{
-  background:#f2f3f1
+  background:#18251f
 }
 .jenga img{
-  padding:12px
+  object-fit:cover
 }
 .cuphead{
   background:#18251f
@@ -616,3 +616,19 @@ details[open] summary{
 
 .studio-intro > .studio-tagline { font-size: clamp(20px, 2.5vw, 26px); color: var(--text); margin-bottom: 16px; line-height: 1.3; letter-spacing: -.02em; }
 @media (max-width: 640px) { .studio-intro .project-meta { flex-wrap: wrap; gap: 8px; font-size: 12px; } }
+.feature-card { grid-column: 1 / -1; }
+.demo-figure { margin: 24px 0 20px; }
+.demo-figure video { display: block; width: 100%; height: auto; border-radius: 6px; }
+.demo-figure figcaption { margin-top: 10px; font-size: 14px; line-height: 1.55; color: var(--muted); }
+@media (min-width: 641px) {
+  .feature-card { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .feature-card .project-image { height: 100%; min-height: 278px; border-bottom: 0; border-right: 1px solid var(--line); }
+  .feature-card .project-image img { position: absolute; inset: 0; }
+  .feature-card .project-image { position: relative; }
+  .feature-card .jenga img { object-position: 85% 50%; }
+  .feature-card .cuphead img { object-position: 8% 50%; transform: scale(1.13); }
+}
+@media (max-width: 640px) {
+  .feature-card .jenga { height: auto; }
+  .feature-card .jenga img { height: auto; }
+}

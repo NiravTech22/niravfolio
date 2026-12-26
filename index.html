@@ -48,6 +48,34 @@
 <p>A product I ship. Experiments I learn from.</p>
 </div>
 <div class="project-grid">
+<article class="project-card feature-card" id="jenga-safety-gate">
+<a class="project-image jenga" href="jenga-ring-setup.jpg" aria-label="Open full-size photo of the Jenga robot setup">
+<img src="jenga-ring-setup.jpg" width="560" height="739" alt="SO-101 robot arm mounted on a black 3D-printed ring track around a Jenga tower, with a webcam on a mast beside it." decoding="async">
+</a>
+<div class="project-body">
+<div class="project-meta">
+<span>Robotics / Safety</span>
+<span class="status">In development</span>
+</div>
+<h3>Jenga Safety Gate</h3>
+<p>Can uncertainty tell a robot when to stop? An SO-101 manipulation experiment testing a safety gate before a block is pulled.</p>
+<figure class="demo-figure">
+<video id="jenga-demo" src="jenga-block-pull.mp4" poster="jenga-block-pull-poster.jpg" width="640" height="480" autoplay muted loop playsinline controls preload="metadata" aria-label="Overhead view of a teleoperated SO-101 arm pulling a block from a Jenga tower and placing it on top."></video>
+<script>if(matchMedia('(prefers-reduced-motion: reduce)').matches){const v=document.getElementById('jenga-demo');v.autoplay=false;v.pause()}</script>
+<figcaption>My modified arm pulls a block and places it on top. Teleoperated, about 2× speed. Autonomous runs are next.</figcaption>
+</figure>
+<ul class="tags" aria-label="Technologies">
+<li>Python</li>
+<li>LeRobot</li>
+<li>OpenCV</li>
+<li>V-JEPA</li>
+</ul>
+<div class="project-links">
+<a href="article-safety-gate.html">Read the research</a>
+<a href="https://github.com/NiravTech22/jenga-safety-gate">GitHub</a>
+</div>
+</div>
+</article>
 <article class="project-card studio-card" id="robo-studio">
 <div class="studio-intro">
 <div class="project-meta"><span>Commercial software / Built by me</span><span class="status">Robotics development</span></div>
@@ -67,34 +95,7 @@
 <div class="studio-footer"><p>Less setup between CAD, simulation, and hardware.</p><a class="button" href="mailto:niravsawant22@gmail.com?subject=ROBO%20Studio%20demo">Request a demo</a></div>
 </article>
 
-<article class="project-card" id="jenga-safety-gate">
-<a class="project-image jenga" href="article-safety-gate.html" aria-label="Read about Jenga Safety Gate">
-<img src="so101-jenga-urdf.png" width="897" height="844" alt="SO-101 robot arm model with its gripper beside a Jenga tower." decoding="async">
-</a>
-<div class="project-body">
-<div class="project-meta">
-<span>Robotics / Safety</span>
-<span class="status">In development</span>
-</div>
-<h3>Jenga Safety Gate</h3>
-<p>Can uncertainty tell a robot when to stop? An SO-101 manipulation experiment testing a safety gate before a block is pulled.</p>
-<div class="project-detail">
-<span>Focus</span>
-<p>Comparing gated and ungated actions on held-out scenarios.</p>
-</div>
-<ul class="tags" aria-label="Technologies">
-<li>Python</li>
-<li>LeRobot</li>
-<li>OpenCV</li>
-<li>V-JEPA</li>
-</ul>
-<div class="project-links">
-<a href="article-safety-gate.html">Read the research</a>
-<a href="https://github.com/NiravTech22/jenga-safety-gate">GitHub</a>
-</div>
-</div>
-</article>
-<article class="project-card" id="cuphead-ai">
+<article class="project-card feature-card" id="cuphead-ai">
 <a class="project-image cuphead" href="https://github.com/NiravTech22/cuphead-ai#experimental-evidence" aria-label="Explore Cuphead AI experiments">
 <img src="cuphead-ai-forest-follies.png" width="966" height="572" alt="Cuphead in the playable Forest Follies scene after autonomous navigation." decoding="async">
 </a>
