@@ -61,7 +61,7 @@
 <p>Can uncertainty tell a robot when to stop? An SO-101 manipulation experiment testing a safety gate before a block is pulled.</p>
 <figure class="demo-figure">
 <video id="jenga-demo" src="jenga-block-pull.mp4" poster="jenga-block-pull-poster.jpg" width="640" height="480" autoplay muted loop playsinline controls preload="metadata" aria-label="Overhead view of a teleoperated SO-101 arm pulling a block from a Jenga tower and placing it on top."></video>
-<script>if(matchMedia('(prefers-reduced-motion: reduce)').matches){const v=document.getElementById('jenga-demo');v.autoplay=false;v.pause()}</script>
+<script>if(matchMedia('(prefers-reduced-motion: reduce)').matches){addEventListener('DOMContentLoaded',()=>document.querySelectorAll('video').forEach(v=>{v.autoplay=false;v.pause()}))}</script>
 <figcaption>My modified arm pulls a block and places it on top. Teleoperated, about 2× speed. Autonomous runs are next.</figcaption>
 </figure>
 <ul class="tags" aria-label="Technologies">
@@ -75,6 +75,14 @@
 <a href="https://github.com/NiravTech22/jenga-safety-gate">GitHub</a>
 </div>
 </div>
+<figure class="vision">
+<video src="jenga-vision-sim.mp4" poster="jenga-vision-sim-poster.jpg" width="960" height="480" autoplay muted loop playsinline preload="metadata" tabindex="0" onclick="this.paused?this.play():this.pause()" onkeydown="if(event.key==='Enter')this.click()" aria-label="Tap to play or pause. Side by side: a simulated camera view of a Jenga tower losing blocks, and the detector marking blocks green and gaps red."></video>
+<figcaption>
+<h4>Computer vision, in simulation</h4>
+<p>The detector finds every block, gap and lean angle from the camera image alone. Green is a block, red is a gap.</p>
+<p>It read 20 of 20 simulated test towers correctly. Real cameras are next.</p>
+</figcaption>
+</figure>
 </article>
 <article class="project-card studio-card" id="robo-studio">
 <div class="studio-intro">
@@ -116,11 +124,11 @@
 <li>Home Assistant</li>
 <li>CAD</li>
 </ul>
+<a class="wiring" href="plant-waterer-wiring.webp">
+<img src="plant-waterer-wiring-preview.webp" width="1590" height="860" alt="Wiring diagram: a Raspberry Pi connects by USB to an Arduino Uno, which reads four soil sensors and switches four pumps through a relay board. The pumps have a separate power supply." loading="lazy">
+<span>Wiring diagram<small>Open full size</small></span>
+</a>
 </div>
-<figure class="wiring">
-<a href="plant-waterer-wiring.webp" aria-label="Open full-size wiring diagram"><img src="plant-waterer-wiring-preview.webp" width="1590" height="860" alt="Wiring diagram: a Raspberry Pi connects by USB to an Arduino Uno, which reads four soil sensors and switches four pumps through a relay board. The pumps have a separate power supply." loading="lazy"></a>
-<figcaption>Wiring diagram <a href="plant-waterer-wiring.webp">Open and zoom</a></figcaption>
-</figure>
 </article>
 <article class="project-card feature-card" id="cuphead-ai">
 <a class="project-image cuphead" href="https://github.com/NiravTech22/cuphead-ai#experimental-evidence" aria-label="Explore Cuphead AI experiments">
