@@ -6,6 +6,7 @@
 <link rel="icon" href="favicon.jpg">
 <script src="theme.js"></script>
 <link rel="stylesheet" href="portfolio.css">
+<script src="apex-charts.js" defer></script>
 <title>Nirav Sawant - Robotics &amp; Software</title>
 <meta name="description" content="Nirav Sawant’s portfolio. Mechatronics and robotics engineering, visual control, and machine learning projects.">
 <meta property="og:title" content="Nirav Sawant - Robotics &amp; Software">
@@ -128,6 +129,43 @@
 <img src="plant-waterer-wiring-preview.webp" width="1590" height="860" alt="Wiring diagram: a Raspberry Pi connects by USB to an Arduino Uno, which reads four soil sensors and switches four pumps through a relay board. The pumps have a separate power supply." loading="lazy">
 <span>Wiring diagram<small>Open full size</small></span>
 </a>
+</div>
+</article>
+<article class="project-card studio-card apex" id="apex-mm">
+<div class="studio-intro">
+<div class="project-meta"><span>Quant / Trading simulation</span><span class="status">In development</span></div>
+<h3>APEX-MM</h3>
+<p class="studio-tagline">Test the trade before you risk money.</p>
+<p>A market maker posts a buy price and a sell price, and earns the gap between them. APEX-MM runs that strategy on a simulated exchange first, showing the likely profit and risk.</p>
+</div>
+<dl class="stats">
+<div><dt>Profit</dt><dd>+32.6</dd></div>
+<div><dt>Trades</dt><dd>50</dd></div>
+<div><dt>Largest drop</dt><dd>24.1</dd></div>
+<div><dt>Average of 16 runs</dt><dd>+33.4</dd></div>
+</dl>
+<figure class="chart">
+<figcaption><h4>One simulated session</h4><p>Price change over 64 seconds, with every trade.</p>
+<ul class="key"><li><i class="k-price"></i>Price</li><li><i class="k-buy"></i>Buy</li><li><i class="k-sell"></i>Sell</li></ul></figcaption>
+<div data-chart="price" data-label="Line chart of simulated price over 64 seconds, with 50 buy and sell trades marked. The session ended with a profit of 32.6 ticks."></div>
+</figure>
+<div class="chart-pair">
+<figure class="chart">
+<figcaption><h4>Range of outcomes</h4><p>Profit in 16 simulated calm markets.</p>
+<ul class="key"><li><i class="k-run"></i>Each run</li><li><i class="k-avg"></i>Average</li></ul></figcaption>
+<div data-chart="range" data-label="Profit paths for 16 simulated runs. They end between 2.2 and 62.3 ticks, with an average of 33.4."></div>
+</figure>
+<figure class="chart">
+<figcaption><h4>Where it wins and loses</h4><p>Average profit by market type, 16 runs each.</p></figcaption>
+<div data-chart="markets" data-label="Average profit by market: volatile 90.0, calm 33.4, switching minus 4.1, crisis minus 13.7, trending minus 19.4, one-sided minus 32.3."></div>
+</figure>
+</div>
+<div class="apex-foot">
+<div class="project-detail"><span>What I found</span><p>I trained an AI agent to set the prices. It averaged +34.4 against +33.4 for a simple rule, too close to call a win.</p></div>
+<p class="note">Simulated prices, not real stocks or options. Profit is in ticks, the smallest price step, after fees.</p>
+<details id="apex-trades"><summary>See all 50 trades</summary><div class="trade-table"><table><thead><tr><th>Time</th><th>Side</th><th>Units</th><th>Price change</th></tr></thead><tbody></tbody></table></div></details>
+<ul class="tags" aria-label="Technologies"><li>Python</li><li>PyTorch</li><li>Reinforcement learning</li><li>SQLite</li></ul>
+<div class="project-links"><a href="https://github.com/NiravTech22/apex-mm/blob/main/docs/research.md">Read the study</a><a href="https://github.com/NiravTech22/apex-mm">GitHub</a></div>
 </div>
 </article>
 <article class="project-card feature-card" id="cuphead-ai">
