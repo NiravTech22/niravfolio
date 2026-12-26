@@ -29,7 +29,7 @@
 <main id="main" class="wrap">
 <section class="hero" aria-labelledby="intro-title">
 <p class="eyebrow">Mechatronics &amp; robotics engineering</p>
-<h1 id="intro-title">Software that meets<br>the <span>real world.</span>
+<h1 id="intro-title">Software that meets <br>the <span>real world.</span>
 </h1>
 <div class="hero-bottom">
 <p>I'm Nirav, an engineering student building robotics, perception, and learning systems. I care about how they work and where they break.</p>
@@ -48,21 +48,26 @@
 <h2 id="work-title">Selected work</h2>
 <p>A product I ship. Experiments I learn from.</p>
 </div>
+<nav class="jump" aria-label="Projects">
+<a href="#jenga-safety-gate">Jenga</a><a href="#robo-studio">ROBO Studio</a><a href="#plant-waterer">Plant Waterer</a><a href="#apex-mm">APEX-MM</a><a href="#cuphead-ai">Cuphead AI</a>
+</nav>
 <div class="project-grid">
 <article class="project-card feature-card" id="jenga-safety-gate">
 <a class="project-image jenga" href="jenga-ring-setup.jpg" aria-label="Open full-size photo of the Jenga robot setup">
 <img src="jenga-ring-setup.jpg" width="560" height="739" alt="SO-101 robot arm mounted on a black 3D-printed ring track around a Jenga tower, with a webcam on a mast beside it." decoding="async">
 </a>
 <div class="project-body">
+<header class="card-head">
 <div class="project-meta">
 <span>Robotics / Safety</span>
 <span class="status">In development</span>
 </div>
 <h3>Jenga Safety Gate</h3>
+</header>
 <p>Can uncertainty tell a robot when to stop? An SO-101 manipulation experiment testing a safety gate before a block is pulled.</p>
 <div class="media">
 <figure class="demo-figure">
-<video id="jenga-demo" src="jenga-block-pull.mp4" poster="jenga-block-pull-poster.jpg" width="640" height="480" autoplay muted loop playsinline controls preload="metadata" aria-label="Overhead view of a teleoperated SO-101 arm pulling a block from a Jenga tower and placing it on top."></video>
+<video id="jenga-demo" src="jenga-block-pull.mp4" poster="jenga-block-pull-poster.jpg" width="640" height="480" autoplay muted loop playsinline preload="metadata" tabindex="0" onclick="this.paused?this.play():this.pause()" onkeydown="if(event.key==='Enter')this.click()" aria-label="Tap to play or pause. Overhead view of a teleoperated SO-101 arm pulling a block from a Jenga tower and placing it on top."></video>
 <script>if(matchMedia('(prefers-reduced-motion: reduce)').matches){addEventListener('DOMContentLoaded',()=>document.querySelectorAll('video').forEach(v=>{v.autoplay=false;v.pause()}))}</script>
 <figcaption><strong>Real arm.</strong> Pulls a block and places it on top. Teleoperated, about 2× speed. Autonomous runs are next.</figcaption>
 </figure>
@@ -85,8 +90,10 @@
 </article>
 <article class="project-card studio-card robo" id="robo-studio">
 <div class="studio-intro">
+<header class="card-head">
 <div class="project-meta"><span>Commercial software / Built by me</span><span class="status">Robotics development</span></div>
 <h3>ROBO Studio</h3>
+</header>
 <p class="studio-tagline">Build in simulation. Ship to your robot.</p>
 <p>ROBO Studio is the robotics software I build and sell. It lets engineers create and test custom workflows before deploying to physical hardware. It’s also the workspace I use to develop, test, and ship my own physical AI.</p>
 <a class="button" href="mailto:niravsawant22@gmail.com?subject=ROBO%20Studio%20demo">Request a demo</a>
@@ -106,11 +113,13 @@
 <img src="plant-waterer-case.webp" width="1158" height="707" alt="Exploded CAD view of the wall case: green lid with a leaf engraving, relay board, Arduino Uno and labelled cable slots." loading="lazy">
 </a>
 <div class="project-body">
+<header class="card-head">
 <div class="project-meta">
 <span>Embedded / Home automation</span>
 <span class="status">In progress</span>
 </div>
 <h3>Autonomous Plant Waterer</h3>
+</header>
 <p>Checks four plants once a day and waters the dry ones. An Arduino reads the soil sensors and runs the pumps from a custom 3D-printable wall case.</p>
 <div class="project-detail">
 <span>Design choice</span>
@@ -130,8 +139,10 @@
 </article>
 <article class="project-card studio-card apex" id="apex-mm">
 <div class="studio-intro">
+<header class="card-head">
 <div class="project-meta"><span>Quant / Trading simulation</span><span class="status">In development</span></div>
 <h3>APEX-MM</h3>
+</header>
 <p class="studio-tagline">Test the trade before you risk money.</p>
 <p>A market maker posts a buy price and a sell price, and earns the gap between them. APEX-MM runs that strategy on a simulated exchange first, showing the likely profit and risk.</p>
 </div>
@@ -170,11 +181,13 @@
 <img src="cuphead-ai-forest-follies.png" width="966" height="572" alt="Cuphead in the playable Forest Follies scene after autonomous navigation." decoding="async">
 </a>
 <div class="project-body">
+<header class="card-head">
 <div class="project-meta">
 <span>Machine learning / Visual control</span>
 <span class="status">Experimental</span>
 </div>
 <h3>Cuphead AI</h3>
+</header>
 <p>A game-playing agent that learns from visual observations, using a frozen V-JEPA encoder and episodic memory to guide its next action.</p>
 <div class="project-detail">
 <span>Progress</span>
