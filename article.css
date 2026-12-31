@@ -13,7 +13,7 @@
   margin-bottom:10px
 }
 .article-header h1{
-  font-size:clamp(30px,4.2vw,42px);
+  font-size:clamp(34px,4.6vw,50px);
   letter-spacing:-.015em;
   line-height:1.12
 }
@@ -37,11 +37,11 @@
   margin:0 0 22px
 }
 .article-content h2{
-  font-size:26px;
+  font-size:30px;
   margin:42px 0 18px
 }
 .article-content h3{
-  font-size:21px;
+  font-size:23px;
   margin:32px 0 16px
 }
 .article-content ul,.article-content ol{

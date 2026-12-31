@@ -29,26 +29,26 @@
 <main id="main" class="wrap">
 <section class="hero" aria-labelledby="intro-title">
 <h1 id="intro-title">I build robots, and the software that runs them.</h1>
-<p>I'm Nirav, a mechatronics and robotics engineering student at Queen’s University. Below is what I'm working on, including the parts that don't work yet.</p>
+<p>I am a Mechatronics and Robotics Engineering student at Queen’s University, with software engineering experience at CIBC.</p>
 </section>
 <section id="projects" class="section" aria-labelledby="work-title">
-<h2 id="work-title">Projects</h2>
+<h2 id="work-title">Selected projects</h2>
 <article class="project" id="jenga-safety-gate">
 <a class="project-image jenga" href="jenga-ring-setup.jpg" aria-label="Open full-size photo of the Jenga robot setup">
 <img src="jenga-ring-setup.jpg" width="560" height="739" alt="SO-101 robot arm mounted on a black 3D-printed ring track around a Jenga tower, with a webcam on a mast beside it." decoding="async">
 </a>
 <div class="project-body">
 <h3>Jenga Safety Gate</h3>
-<p>An SO-101 arm that pulls blocks from a Jenga tower. I'm testing whether the model's own uncertainty can tell the arm to stop before a bad pull.</p>
+<p>An SO-101 robot arm that pulls blocks from a Jenga tower. The project tests whether a model's own uncertainty can stop the arm before a bad pull.</p>
 <div class="media">
 <figure>
 <video id="jenga-demo" src="jenga-block-pull.mp4" poster="jenga-block-pull-poster.jpg" width="640" height="480" autoplay muted loop playsinline preload="metadata" tabindex="0" onclick="this.paused?this.play():this.pause()" onkeydown="if(event.key==='Enter')this.click()" aria-label="Tap to play or pause. Overhead view of a teleoperated SO-101 arm pulling a block from a Jenga tower and placing it on top."></video>
 <script>if(matchMedia('(prefers-reduced-motion: reduce)').matches){addEventListener('DOMContentLoaded',()=>document.querySelectorAll('video').forEach(v=>{v.autoplay=false;v.pause()}))}</script>
-<figcaption>The real arm pulling a block and placing it on top. I'm driving it here, and the clip is about 2× speed. Autonomous runs are next.</figcaption>
+<figcaption>The arm pulls a block and places it on top. Teleoperated, shown at about 2× speed. Autonomous runs are next.</figcaption>
 </figure>
 <figure class="vision">
 <video src="jenga-vision-sim.mp4" poster="jenga-vision-sim-poster.jpg" width="960" height="480" autoplay muted loop playsinline preload="metadata" tabindex="0" onclick="this.paused?this.play():this.pause()" onkeydown="if(event.key==='Enter')this.click()" aria-label="Tap to play or pause. Side by side: a simulated camera view of a Jenga tower losing blocks, and the detector marking blocks green and gaps red."></video>
-<figcaption>Finding blocks (green), gaps (red) and the tower's lean from the image alone. It read 20 of 20 simulated towers correctly. Real cameras are next.</figcaption>
+<figcaption>The vision system finds blocks (green), gaps (red) and the tower's lean from the image alone. It read 20 of 20 simulated towers correctly. Real cameras are next.</figcaption>
 </figure>
 </div>
 <p class="made-with">Python, LeRobot, OpenCV, V-JEPA</p>
@@ -59,9 +59,9 @@
 <div class="project-image"><a href="robo-studio.png" aria-label="Open full-size ROBO Studio screenshot"><img src="robo-studio.png" width="1912" height="954" loading="lazy" decoding="async" alt="ROBO Studio showing a robot arm digital twin, real and simulated camera feeds, a workflow pipeline, and simulation telemetry."></a></div>
 <div class="project-body">
 <h3>ROBO Studio</h3>
-<p>Robotics software I build and sell. You set up a workflow, test it in simulation, then run it on the real robot. I use it for my own robots too.</p>
-<p>It turns CAD files into a URDF and sets up the joints for you. It also maps live camera footage into the simulation, so you can compare the two.</p>
-<p class="project-links"><a href="mailto:niravsawant22@gmail.com?subject=ROBO%20Studio%20demo">Ask for a demo</a></p>
+<p>Robotics software that I build and sell. Engineers set up a workflow, test it in simulation, then run it on the physical robot. I use it on my own robots as well.</p>
+<p>It turns CAD files into a URDF and defines the joints automatically. It also maps live camera footage into the simulation for comparison.</p>
+<p class="project-links"><a href="mailto:niravsawant22@gmail.com?subject=ROBO%20Studio%20demo">Request a demo</a></p>
 </div>
 </article>
 <article class="project no-image" id="corvette">
@@ -75,8 +75,8 @@
 <img src="plant-waterer-case.webp" width="1158" height="707" alt="Exploded CAD view of the wall case: green lid with a leaf engraving, relay board, Arduino Uno and labelled cable slots." loading="lazy">
 </a>
 <div class="project-body">
-<h3>Plant waterer</h3>
-<p>Checks four plants once a day and waters the dry ones. An Arduino reads the soil sensors and runs the pumps, all in a wall case I designed for 3D printing. Still in progress.</p>
+<h3>Autonomous Plant Waterer</h3>
+<p>Checks four plants once a day and waters the dry ones. An Arduino reads the soil sensors and runs the pumps, all in a wall case I designed for 3D printing. In progress.</p>
 <p>The pumps have their own power supply, and relays keep it separate from the Arduino and sensors.</p>
 <a class="wiring" href="plant-waterer-wiring.webp">
 <img src="plant-waterer-wiring-preview.webp" width="1590" height="860" alt="Wiring diagram: a Raspberry Pi connects by USB to an Arduino Uno, which reads four soil sensors and switches four pumps through a relay board. The pumps have a separate power supply." loading="lazy">
@@ -127,7 +127,7 @@
 <div class="project-body">
 <h3>Cuphead AI</h3>
 <p>An agent that plays Cuphead by looking at the game. A frozen V-JEPA encoder reads each frame, and a memory of past attempts helps pick the next move.</p>
-<p>It has reached Forest Follies on its own. It can't get through the combat yet.</p>
+<p>It has reached Forest Follies on its own. Completing the combat is the next goal.</p>
 <p class="made-with">Python, PyTorch, V-JEPA</p>
 <p class="project-links"><a href="https://github.com/NiravTech22/cuphead-ai#experimental-evidence">See the experiments</a> <a href="https://github.com/NiravTech22/cuphead-ai">Code</a></p>
 </div>
@@ -210,7 +210,7 @@
 <section id="contact" class="section split contact-section" aria-labelledby="contact-title">
 <h2 id="contact-title">Contact</h2>
 <div>
-<p>Email me about engineering jobs, project work, or anything on this page.</p>
+<p>For engineering roles and project work, please get in touch by email.</p>
 <a class="contact-email" href="mailto:niravsawant22@gmail.com">niravsawant22@gmail.com</a>
 <div class="contact-links">
 <a href="https://www.linkedin.com/in/nirav-sawant-11b739300/">LinkedIn</a>
