@@ -32,7 +32,7 @@
 <p>I am a Mechatronics and Robotics Engineering student at Queen’s University, with software engineering experience at CIBC.</p>
 </section>
 <section id="projects" class="section" aria-labelledby="work-title">
-<h2 id="work-title">Selected projects</h2>
+<h2 id="work-title">Selected work</h2>
 <article class="project" id="jenga-safety-gate">
 <a class="project-image jenga" href="jenga-ring-setup.jpg" aria-label="Open full-size photo of the Jenga robot setup">
 <img src="jenga-ring-setup.jpg" width="560" height="739" alt="SO-101 robot arm mounted on a black 3D-printed ring track around a Jenga tower, with a webcam on a mast beside it." decoding="async">
@@ -62,21 +62,6 @@
 <p>Robotics software that I build and sell. Engineers set up a workflow, test it in simulation, then run it on the physical robot. I use it on my own robots as well.</p>
 <p>It turns CAD files into a URDF and defines the joints automatically. It also maps live camera footage into the simulation for comparison.</p>
 <p class="project-links"><a href="mailto:niravsawant22@gmail.com?subject=ROBO%20Studio%20demo">Request a demo</a></p>
-</div>
-</article>
-<article class="project" id="plant-waterer">
-<a class="project-image plant" href="plant-waterer-case.webp" aria-label="Open full-size view of the plant waterer case">
-<img src="plant-waterer-case.webp" width="1158" height="707" alt="Exploded CAD view of the wall case: green lid with a leaf engraving, relay board, Arduino Uno and labelled cable slots." loading="lazy">
-</a>
-<div class="project-body">
-<h3>Autonomous Plant Waterer</h3>
-<p>Checks four plants once a day and waters the dry ones. An Arduino reads the soil sensors and runs the pumps, all in a wall case I designed for 3D printing. In progress.</p>
-<p>The pumps have their own power supply, and relays keep it separate from the Arduino and sensors.</p>
-<a class="wiring" href="plant-waterer-wiring.webp">
-<img src="plant-waterer-wiring-preview.webp" width="1590" height="860" alt="Wiring diagram: a Raspberry Pi connects by USB to an Arduino Uno, which reads four soil sensors and switches four pumps through a relay board. The pumps have a separate power supply." loading="lazy">
-<span>Wiring diagram<small>Open full size</small></span>
-</a>
-<p class="made-with">Arduino, Raspberry Pi, Home Assistant, CAD</p>
 </div>
 </article>
 <article class="project wide apex" id="apex-mm">
@@ -114,6 +99,39 @@
 <p class="project-links"><a href="https://github.com/NiravTech22/apex-mm/blob/main/docs/research.md">Read the study</a> <a href="https://github.com/NiravTech22/apex-mm">Code</a></p>
 </div>
 </article>
+<div class="project-grid">
+<article class="project" id="eyes">
+<div class="project-image"><img src="eyes-chess.svg" width="800" height="600" loading="lazy" alt="Chessboard showing the final position of a game: EYES, playing White, has checkmated Stockfish."></div>
+<div class="project-body">
+<h3>EYES</h3>
+<p>A chess engine written in Python, with its own search and evaluation, plus a pipeline for training it on games it plays against itself. Against Stockfish set to a 1500 rating it won 25 of 40 games, drew 3 and lost 12. Shown here: a checkmate against the 1700 setting.</p>
+<p class="made-with">Python, PyTorch, NNUE</p>
+</div>
+</article>
+<article class="project" id="thermostat">
+<a class="project-image" href="thermostat.jpg" aria-label="Open full-size photo of the thermostat"><img src="thermostat.jpg" width="1040" height="780" loading="lazy" alt="Handheld black thermostat with a round colour screen showing an 18.1 degree target, beside a metal dial."></a>
+<div class="project-body">
+<h3>Servo Thermostat</h3>
+<p>Adds smart control to an old heater by flipping its switch with a servo. It learns how fast the room warms and cools, and pauses that learning when something unusual happens, such as an open window.</p>
+<p class="made-with">ESP32, C++, embedded control</p>
+<p class="project-links"><a href="https://github.com/NiravTech22/thermostat">Code</a></p>
+</div>
+</article>
+<article class="project" id="plant-waterer">
+<a class="project-image plant" href="plant-waterer-case.webp" aria-label="Open full-size view of the plant waterer case">
+<img src="plant-waterer-case.webp" width="1158" height="707" alt="Exploded CAD view of the wall case: green lid with a leaf engraving, relay board, Arduino Uno and labelled cable slots." loading="lazy">
+</a>
+<div class="project-body">
+<h3>Autonomous Plant Waterer</h3>
+<p>Checks four plants once a day and waters the dry ones. An Arduino reads the soil sensors and runs the pumps, all in a wall case I designed for 3D printing. In progress.</p>
+<p>The pumps have their own power supply, and relays keep it separate from the Arduino and sensors.</p>
+<a class="wiring" href="plant-waterer-wiring.webp">
+<img src="plant-waterer-wiring-preview.webp" width="1590" height="860" alt="Wiring diagram: a Raspberry Pi connects by USB to an Arduino Uno, which reads four soil sensors and switches four pumps through a relay board. The pumps have a separate power supply." loading="lazy">
+<span>Wiring diagram<small>Open full size</small></span>
+</a>
+<p class="made-with">Arduino, Raspberry Pi, Home Assistant, CAD</p>
+</div>
+</article>
 <article class="project" id="cuphead-ai">
 <a class="project-image cuphead" href="https://github.com/NiravTech22/cuphead-ai#experimental-evidence" aria-label="Explore Cuphead AI experiments">
 <img src="cuphead-ai-forest-follies.png" width="966" height="572" alt="Cuphead in the playable Forest Follies scene after autonomous navigation." decoding="async">
@@ -126,6 +144,7 @@
 <p class="project-links"><a href="https://github.com/NiravTech22/cuphead-ai#experimental-evidence">See the experiments</a> <a href="https://github.com/NiravTech22/cuphead-ai">Code</a></p>
 </div>
 </article>
+</div>
 </section>
 <section id="about" class="section split" aria-labelledby="about-title">
 <h2 id="about-title">About</h2>
