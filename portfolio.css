@@ -1,21 +1,21 @@
 :root{
   color-scheme:light;
-  --bg:#fcfcfb;
-  --text:#202522;
-  --muted:#626a65;
-  --accent:#315d49;
-  --line:#dce1dc;
-  --surface:#f1f3ef;
-  --accent-rgb:49,93,73;
+  --bg:#fffaf3;
+  --text:#2e1605;
+  --muted:#6f5a49;
+  --accent:#a62d66;
+  --line:#eadac6;
+  --surface:#fbeed8;
+  --accent-rgb:166,45,102;
   --card-border:var(--line);
   --card-bg:var(--surface);
   --card:#fff;
-  --button-bg:#202522;
+  --button-bg:#4a2408;
   --button-text:#fff;
-  --tag-text:#535e56;
-  --selection:#dce9dc;
-  --detail-line:#bacbbd;
-  --hover-border:#869c8c
+  --tag-text:#654c39;
+  --selection:#f9d3e8;
+  --detail-line:#d9bd9c;
+  --hover-border:#c98fae
 }
 *{
   box-sizing:border-box
@@ -206,7 +206,7 @@ h1,h2,h3,h4{
 }
 .project-image{
   height:278px;
-  background:#edf0ed;
+  background:#fbeed8;
   display:flex;
   align-items:center;
   justify-content:center;
@@ -219,13 +219,13 @@ h1,h2,h3,h4{
   object-fit:contain
 }
 .jenga{
-  background:#18251f
+  background:#2f1c0f
 }
 .jenga img{
   object-fit:cover
 }
 .cuphead{
-  background:#18251f
+  background:#2f1c0f
 }
 .cuphead img{
   object-fit:cover
@@ -558,20 +558,20 @@ details[open] summary{
 /* Both palettes share the same layout and readable contrast. */
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #111613;
-  --text: #edf2ed;
-  --muted: #a9b4ac;
-  --accent: #a0cfaf;
-  --line: #344039;
-  --surface: #222c25;
-  --card: #18201b;
-  --button-bg: #b5d8bd;
-  --button-text: #14251a;
-  --tag-text: #c0cec3;
-  --selection: #365442;
-  --detail-line: #577762;
-  --hover-border: #8bb298;
-  --accent-rgb: 160, 207, 175;
+  --bg: #1a0f08;
+  --text: #fff0e0;
+  --muted: #c9b3a0;
+  --accent: #f9b0d9;
+  --line: #4a3322;
+  --surface: #2f1c0f;
+  --card: #24150b;
+  --button-bg: #f4a6d3;
+  --button-text: #3a1a05;
+  --tag-text: #dcc6b2;
+  --selection: #7a3a5c;
+  --detail-line: #7d5a3e;
+  --hover-border: #c98fae;
+  --accent-rgb: 249, 176, 217;
   --code-string: #e6bf89;
 }
 .button:hover { color: var(--bg); }
@@ -699,8 +699,8 @@ details[open] summary{
 
 /* Phones: image-led cards, titles on the photo, swipeable media. */
 @media (max-width: 640px) {
-  body { --page: #eef1ec; background: var(--page); }
-  :root[data-theme="dark"] body { --page: #0c100e; }
+  body { --page: #fdf3e6; background: var(--page); }
+  :root[data-theme="dark"] body { --page: #150c06; }
   html { scroll-padding-top: 72px; }
   .site-header { position: sticky; top: 0; z-index: 5; width: 100%; flex-wrap: nowrap; min-height: 56px; padding: 0 20px; gap: 12px; border: 0; background: color-mix(in srgb, var(--page) 86%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
   .site-header .wordmark { flex: none; font-size: 18px; line-height: 44px; }
@@ -739,12 +739,12 @@ details[open] summary{
   .project-image img, .feature-card .project-image img { width: 100%; height: auto; aspect-ratio: 6 / 5; object-fit: cover; }
   .feature-card .jenga img { aspect-ratio: 8 / 9; object-position: 50% 45%; }
   .feature-card .plant img { object-position: 46% 50%; padding-bottom: 34px; background: #0b0b0b; }
-  .feature-card .cuphead { background: #0c1310; }
+  .feature-card .cuphead { background: #1a0f08; }
   .feature-card .cuphead img { object-position: 8% 92%; padding-bottom: 78px; margin-top: -14px; transform: none; }
   .studio-figure img { aspect-ratio: 6 / 5; object-fit: cover; object-position: 47% 40%; }
-  .card-head { position: relative; z-index: 1; align-self: end; margin: 0 !important; padding: 72px 18px 16px; color: #fff; background: linear-gradient(transparent, rgba(8, 14, 11, .62) 45%, rgba(8, 14, 11, .9)); pointer-events: none; }
+  .card-head { position: relative; z-index: 1; align-self: end; margin: 0 !important; padding: 72px 18px 16px; color: #fff; background: linear-gradient(transparent, rgba(26, 13, 5, .62) 45%, rgba(26, 13, 5, .9)); pointer-events: none; }
   .card-head .project-meta, .studio-intro .card-head .project-meta { flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-bottom: 8px; color: rgba(255, 255, 255, .84); font-size: 12px; }
-  .card-head .status { padding: 2px 9px; border-radius: 999px; background: #b5d8bd; color: #14251a; }
+  .card-head .status { padding: 2px 9px; border-radius: 999px; background: #f4a6d3; color: #3a1a05; }
   .card-head h3, .studio-intro .card-head h3 { margin: 0; font-size: 29px; line-height: 1.08; }
 
   .project-body > p, .studio-intro > p { margin-top: 16px; }
@@ -766,8 +766,8 @@ details[open] summary{
   .project-body > .wiring { margin-block: 16px 18px; padding: 10px; border-radius: 14px; background: var(--surface); }
   .wiring img { width: 112px; padding: 4px; border: 0; }
 
-  .apex .card-head { grid-row: auto; padding: 24px 18px 4px; background: #1d3a2c; }
-  .apex > .studio-intro { display: block; padding: 0 0 20px; background: #1d3a2c; color: #fff; }
+  .apex .card-head { grid-row: auto; padding: 24px 18px 4px; background: #4a2408; }
+  .apex > .studio-intro { display: block; padding: 0 0 20px; background: #4a2408; color: #fff; }
   .apex > .studio-intro > .studio-tagline { margin-top: 8px; color: #fff; }
   .apex > .studio-intro > p { color: rgba(255, 255, 255, .8); }
   .apex .stats { grid-template-columns: 1fr 1fr; gap: 1px; padding: 0; background: var(--line); }
@@ -793,11 +793,11 @@ details[open] summary{
   details { margin-top: 10px; }
   .about-grid { gap: 18px; }
 
-  .contact-section { margin: 40px 0 20px; padding: 32px 22px 24px; border-radius: 22px; background: #1d3a2c; color: #fff; }
-  .contact-section .eyebrow { margin-bottom: 14px; color: #b5d8bd; }
+  .contact-section { margin: 40px 0 20px; padding: 32px 22px 24px; border-radius: 22px; background: #4a2408; color: #fff; }
+  .contact-section .eyebrow { margin-bottom: 14px; color: #f4a6d3; }
   .contact-section h2 { font-size: 32px; }
   .contact-section > p:not(.eyebrow) { color: rgba(255, 255, 255, .8); }
-  .contact-section .contact-email { display: block; padding: 13px; border-radius: 999px; background: #b5d8bd; color: #14251a; font-size: 16px; letter-spacing: 0; text-align: center; text-decoration: none; }
+  .contact-section .contact-email { display: block; padding: 13px; border-radius: 999px; background: #f4a6d3; color: #3a1a05; font-size: 16px; letter-spacing: 0; text-align: center; text-decoration: none; }
   .contact-links { gap: 10px; margin-top: 10px; }
   .contact-links a { flex: 1; padding: 12px; border: 1px solid rgba(255, 255, 255, .35); border-radius: 999px; color: #fff; text-align: center; text-decoration: none; }
   .site-footer { border: 0; padding-top: 0; }
@@ -817,10 +817,10 @@ details[open] summary{
   --surface: #fbeed8;
   color: var(--text);
   background: var(--nav-bg);
-  border-bottom: 4px solid var(--nav-edge);
+  border-bottom: 2px solid var(--nav-edge);
   /* Paint the bar edge to edge while its content stays on the page grid. */
   box-shadow: 0 0 0 100vmax var(--nav-bg);
-  border-image: conic-gradient(var(--nav-edge) 0 0) 0 0 4 0 / 0 0 4px 0 / 0 100vmax 0 100vmax;
+  border-image: conic-gradient(var(--nav-edge) 0 0) 0 0 2 0 / 0 0 2px 0 / 0 100vmax 0 100vmax;
   clip-path: inset(0 -100vmax);
 }
 :root[data-theme="dark"] .site-header {
@@ -835,7 +835,7 @@ details[open] summary{
 .site-header .wordmark::before { content: ""; width: 44px; height: 44px; margin-right: 10px; background: url("favicon.png") center / contain no-repeat; }
 @media (min-width: 641px) { .site-header { min-height: 84px; } }
 @media (max-width: 640px) {
-  .site-header { border: 0; border-bottom: 3px solid var(--nav-edge); border-image: none; box-shadow: none; clip-path: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .site-header { border: 0; border-bottom: 2px solid var(--nav-edge); border-image: none; box-shadow: none; clip-path: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
   .site-header .wordmark::before { width: 30px; height: 30px; margin-right: 6px; }
 }
 @media (max-width: 389px) {
