@@ -89,7 +89,7 @@ img, video { display: block; max-width: 100%; }
 .project-body > p + p { margin-top: 14px; }
 .project-image img { width: 100%; height: auto; }
 #robo-studio { grid-template-columns: 7fr 5fr; }
-.project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px 64px; padding: 56px 0; }
+.project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; padding: 56px 0; }
 .project-grid .project { display: block; padding: 0; }
 .project-grid .project-image { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: #0b0b0b; }
 .project-grid .project-image img { height: 100%; object-fit: cover; }
@@ -176,7 +176,7 @@ summary { width: fit-content; cursor: pointer; }
 
 @media (max-width: 800px) {
   .project, #robo-studio, .split { grid-template-columns: minmax(0, 1fr); gap: 24px; }
-  .project-grid { gap: 56px 32px; }
+  .project-grid { grid-template-columns: minmax(0, 1fr); gap: 56px; }
   .wide .project-body { display: block; }
   .charts { grid-template-columns: minmax(0, 1fr); }
 }
@@ -192,7 +192,7 @@ summary { width: fit-content; cursor: pointer; }
   .hero p { margin-top: 22px; font-size: 18px; }
   .section { padding: 56px 0; }
   #projects { padding-bottom: 32px; }
-  .project-grid { grid-template-columns: minmax(0, 1fr); padding: 32px 0; }
+  .project-grid { padding: 32px 0; }
   .section h2 { font-size: 32px; }
   .project { padding: 32px 0; }
   .stats { grid-template-columns: 1fr 1fr; margin: 24px 0; }
