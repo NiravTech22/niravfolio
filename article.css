@@ -8,15 +8,13 @@
   margin-bottom:32px
 }
 .article-kicker{
-  font-size:12px;
-  letter-spacing:.1em;
-  text-transform:uppercase;
-  color:var(--accent);
-  margin-bottom:20px
+  color:var(--muted);
+  font-size:15px;
+  margin-bottom:10px
 }
 .article-header h1{
-  font-size:clamp(32px,5vw,52px);
-  letter-spacing:-.045em;
+  font-size:clamp(30px,4.2vw,42px);
+  letter-spacing:-.015em;
   line-height:1.12
 }
 .article-meta{
@@ -32,7 +30,7 @@
 }
 .article-content{
   font-size:17px;
-  line-height:1.8;
+  line-height:1.65;
   overflow-wrap:break-word
 }
 .article-content p{
@@ -40,7 +38,6 @@
 }
 .article-content h2{
   font-size:26px;
-  letter-spacing:-.7px;
   margin:42px 0 18px
 }
 .article-content h3{
@@ -60,7 +57,6 @@
 .article-content figure{
   margin:32px 0;
   border:1px solid var(--line);
-  border-radius:6px;
   overflow:hidden
 }
 .article-content figure img,.article-content figure svg{
@@ -81,7 +77,6 @@
 .claim,blockquote,.lede-note{
   margin:28px 0;
   padding:20px 24px;
-  border-left:3px solid var(--accent);
   background:var(--surface)
 }
 .table-wrap{
@@ -105,7 +100,6 @@ pre{
   overflow-x:auto;
   padding:20px;
   background:var(--surface);
-  border-radius:6px;
   font-size:14px
 }
 code{
@@ -133,7 +127,6 @@ code{
   background:var(--surface);
   padding:20px;
   overflow:auto;
-  border-radius:6px
 }
 .code-block pre{
   padding:0

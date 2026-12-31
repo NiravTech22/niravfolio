@@ -10,7 +10,7 @@
 <title>Nirav Sawant - Robotics &amp; Software</title>
 <meta name="description" content="Nirav Sawant’s portfolio. Mechatronics and robotics engineering, visual control, and machine learning projects.">
 <meta property="og:title" content="Nirav Sawant - Robotics &amp; Software">
-<meta property="og:description" content="Software that meets the real world. Selected robotics and machine learning projects.">
+<meta property="og:description" content="Robots, the software that runs them, and a 1995 Corvette.">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://niravsawant.com/">
 </head>
@@ -28,123 +28,68 @@
 </header>
 <main id="main" class="wrap">
 <section class="hero" aria-labelledby="intro-title">
-<p class="eyebrow">Mechatronics &amp; robotics engineering</p>
-<h1 id="intro-title">Software that meets <br>the <span>real world.</span>
-</h1>
-<div class="hero-bottom">
-<p>I'm Nirav, an engineering student building robotics, perception, and learning systems. I care about how they work and where they break.</p>
-<div class="hero-links">
-<a class="button" href="#projects">Explore my work</a>
-<a class="text-link" href="mailto:niravsawant22@gmail.com">Get in touch</a>
-</div>
-</div>
-<div class="hero-footnote">
-<span>Queen’s University</span>
-<span>Python / C++ / ROS 2 / PyTorch</span>
-</div>
+<h1 id="intro-title">I build robots, and the software that runs them.</h1>
+<p>I'm Nirav, a mechatronics and robotics engineering student at Queen’s University. Below is what I'm working on, including the parts that don't work yet.</p>
 </section>
 <section id="projects" class="section" aria-labelledby="work-title">
-<div class="section-heading">
-<h2 id="work-title">Selected work</h2>
-<p>A product I ship. Experiments I learn from.</p>
-</div>
-<nav class="jump" aria-label="Projects">
-<a href="#jenga-safety-gate">Jenga</a><a href="#robo-studio">ROBO Studio</a><a href="#plant-waterer">Plant Waterer</a><a href="#apex-mm">APEX-MM</a><a href="#cuphead-ai">Cuphead AI</a>
-</nav>
-<div class="project-grid">
-<article class="project-card feature-card" id="jenga-safety-gate">
+<h2 id="work-title">Projects</h2>
+<article class="project" id="jenga-safety-gate">
 <a class="project-image jenga" href="jenga-ring-setup.jpg" aria-label="Open full-size photo of the Jenga robot setup">
 <img src="jenga-ring-setup.jpg" width="560" height="739" alt="SO-101 robot arm mounted on a black 3D-printed ring track around a Jenga tower, with a webcam on a mast beside it." decoding="async">
 </a>
 <div class="project-body">
-<header class="card-head">
-<div class="project-meta">
-<span>Robotics / Safety</span>
-<span class="status">In development</span>
-</div>
 <h3>Jenga Safety Gate</h3>
-</header>
-<p>Can uncertainty tell a robot when to stop? An SO-101 manipulation experiment testing a safety gate before a block is pulled.</p>
+<p>An SO-101 arm that pulls blocks from a Jenga tower. I'm testing whether the model's own uncertainty can tell the arm to stop before a bad pull.</p>
 <div class="media">
-<figure class="demo-figure">
+<figure>
 <video id="jenga-demo" src="jenga-block-pull.mp4" poster="jenga-block-pull-poster.jpg" width="640" height="480" autoplay muted loop playsinline preload="metadata" tabindex="0" onclick="this.paused?this.play():this.pause()" onkeydown="if(event.key==='Enter')this.click()" aria-label="Tap to play or pause. Overhead view of a teleoperated SO-101 arm pulling a block from a Jenga tower and placing it on top."></video>
 <script>if(matchMedia('(prefers-reduced-motion: reduce)').matches){addEventListener('DOMContentLoaded',()=>document.querySelectorAll('video').forEach(v=>{v.autoplay=false;v.pause()}))}</script>
-<figcaption><strong>Real arm.</strong> Pulls a block and places it on top. Teleoperated, about 2× speed. Autonomous runs are next.</figcaption>
+<figcaption>The real arm pulling a block and placing it on top. I'm driving it here, and the clip is about 2× speed. Autonomous runs are next.</figcaption>
 </figure>
 <figure class="vision">
 <video src="jenga-vision-sim.mp4" poster="jenga-vision-sim-poster.jpg" width="960" height="480" autoplay muted loop playsinline preload="metadata" tabindex="0" onclick="this.paused?this.play():this.pause()" onkeydown="if(event.key==='Enter')this.click()" aria-label="Tap to play or pause. Side by side: a simulated camera view of a Jenga tower losing blocks, and the detector marking blocks green and gaps red."></video>
-<figcaption><strong>Vision, in simulation.</strong> Finds each block (green), gap (red) and the lean from the image alone. It read 20 of 20 simulated test towers correctly. Real cameras are next.</figcaption>
+<figcaption>Finding blocks (green), gaps (red) and the tower's lean from the image alone. It read 20 of 20 simulated towers correctly. Real cameras are next.</figcaption>
 </figure>
 </div>
-<ul class="tags" aria-label="Technologies">
-<li>Python</li>
-<li>LeRobot</li>
-<li>OpenCV</li>
-<li>V-JEPA</li>
-</ul>
-<div class="project-links">
-<a href="article-safety-gate.html">Read the research</a>
-<a href="https://github.com/NiravTech22/jenga-safety-gate">GitHub</a>
-</div>
+<p class="made-with">Python, LeRobot, OpenCV, V-JEPA</p>
+<p class="project-links"><a href="article-safety-gate.html">Read the write-up</a> <a href="https://github.com/NiravTech22/jenga-safety-gate">Code</a></p>
 </div>
 </article>
-<article class="project-card studio-card robo" id="robo-studio">
-<div class="studio-intro">
-<header class="card-head">
-<div class="project-meta"><span>Commercial software / Built by me</span><span class="status">Robotics development</span></div>
+<article class="project" id="robo-studio">
+<div class="project-image"><a href="robo-studio.png" aria-label="Open full-size ROBO Studio screenshot"><img src="robo-studio.png" width="1912" height="954" loading="lazy" decoding="async" alt="ROBO Studio showing a robot arm digital twin, real and simulated camera feeds, a workflow pipeline, and simulation telemetry."></a></div>
+<div class="project-body">
 <h3>ROBO Studio</h3>
-</header>
-<p class="studio-tagline">Build in simulation. Ship to your robot.</p>
-<p>ROBO Studio is the robotics software I build and sell. It lets engineers create and test custom workflows before deploying to physical hardware. It’s also the workspace I use to develop, test, and ship my own physical AI.</p>
-<a class="button" href="mailto:niravsawant22@gmail.com?subject=ROBO%20Studio%20demo">Request a demo</a>
-</div>
-<figure class="studio-figure">
-<a href="robo-studio.png" aria-label="Open full-size ROBO Studio screenshot"><img src="robo-studio.png" width="1912" height="954" loading="lazy" decoding="async" alt="ROBO Studio showing a robot arm digital twin, real and simulated camera feeds, a workflow pipeline, and simulation telemetry."></a>
-</figure>
-<div class="studio-features">
-<div><h4>CAD to simulation</h4><p>Drag and drop CAD into a URDF workflow with automatic joint linkage definition. Spend less time preparing models and more time building.</p></div>
-<div><h4>Connect the physical world</h4><p>Map real-time camera footage directly into simulation, with advanced simulation data to inspect how your system behaves.</p></div>
-<div><h4>Test before deployment</h4><p>Build and test custom robotics workflows before shipping them to hardware, using the same software I use on my own robots.</p></div>
+<p>Robotics software I build and sell. You set up a workflow, test it in simulation, then run it on the real robot. I use it for my own robots too.</p>
+<p>It turns CAD files into a URDF and sets up the joints for you. It also maps live camera footage into the simulation, so you can compare the two.</p>
+<p class="project-links"><a href="mailto:niravsawant22@gmail.com?subject=ROBO%20Studio%20demo">Ask for a demo</a></p>
 </div>
 </article>
-
-<article class="project-card feature-card" id="plant-waterer">
+<article class="project no-image" id="corvette">
+<div class="project-body">
+<h3>1995 Corvette C4</h3>
+<p>I restored the electronics that run the headlights, traced a misfire to its cylinder, and rebuilt the engine.</p>
+</div>
+</article>
+<article class="project" id="plant-waterer">
 <a class="project-image plant" href="plant-waterer-case.webp" aria-label="Open full-size view of the plant waterer case">
 <img src="plant-waterer-case.webp" width="1158" height="707" alt="Exploded CAD view of the wall case: green lid with a leaf engraving, relay board, Arduino Uno and labelled cable slots." loading="lazy">
 </a>
 <div class="project-body">
-<header class="card-head">
-<div class="project-meta">
-<span>Embedded / Home automation</span>
-<span class="status">In progress</span>
-</div>
-<h3>Autonomous Plant Waterer</h3>
-</header>
-<p>Checks four plants once a day and waters the dry ones. An Arduino reads the soil sensors and runs the pumps from a custom 3D-printable wall case.</p>
-<div class="project-detail">
-<span>Design choice</span>
-<p>Pumps have their own power supply. Relays keep it separate from the Arduino and sensors.</p>
-</div>
-<ul class="tags" aria-label="Technologies">
-<li>Arduino</li>
-<li>Raspberry Pi</li>
-<li>Home Assistant</li>
-<li>CAD</li>
-</ul>
+<h3>Plant waterer</h3>
+<p>Checks four plants once a day and waters the dry ones. An Arduino reads the soil sensors and runs the pumps, all in a wall case I designed for 3D printing. Still in progress.</p>
+<p>The pumps have their own power supply, and relays keep it separate from the Arduino and sensors.</p>
 <a class="wiring" href="plant-waterer-wiring.webp">
 <img src="plant-waterer-wiring-preview.webp" width="1590" height="860" alt="Wiring diagram: a Raspberry Pi connects by USB to an Arduino Uno, which reads four soil sensors and switches four pumps through a relay board. The pumps have a separate power supply." loading="lazy">
 <span>Wiring diagram<small>Open full size</small></span>
 </a>
+<p class="made-with">Arduino, Raspberry Pi, Home Assistant, CAD</p>
 </div>
 </article>
-<article class="project-card studio-card apex" id="apex-mm">
-<div class="studio-intro">
-<header class="card-head">
-<div class="project-meta"><span>Quant / Trading simulation</span><span class="status">In development</span></div>
+<article class="project wide apex" id="apex-mm">
+<div class="project-body">
 <h3>APEX-MM</h3>
-</header>
-<p class="studio-tagline">Test the trade before you risk money.</p>
-<p>A market maker posts a buy price and a sell price, and earns the gap between them. APEX-MM runs that strategy on a simulated exchange first, showing the likely profit and risk.</p>
+<p>A market maker posts a buy price and a sell price, and earns the gap between them. APEX-MM runs that strategy on a simulated exchange to show the likely profit and risk before any money is involved.</p>
+<p>I also trained an AI agent to set the prices. It averaged +34.4 against +33.4 for a simple rule, which is too close to call a win.</p>
 </div>
 <dl class="stats">
 <div><dt>Profit</dt><dd>+32.6</dd></div>
@@ -169,68 +114,44 @@
 </figure>
 </div>
 <div class="apex-foot">
-<div class="project-detail"><span>What I found</span><p>I trained an AI agent to set the prices. It averaged +34.4 against +33.4 for a simple rule, too close to call a win.</p></div>
 <p class="note">Simulated prices, not real stocks or options. Profit is in ticks, the smallest price step, after fees.</p>
 <details id="apex-trades"><summary>See all 50 trades</summary><div class="trade-table"><table><thead><tr><th>Time</th><th>Side</th><th>Units</th><th>Price change</th></tr></thead><tbody></tbody></table></div></details>
-<ul class="tags" aria-label="Technologies"><li>Python</li><li>PyTorch</li><li>Reinforcement learning</li><li>SQLite</li></ul>
-<div class="project-links"><a href="https://github.com/NiravTech22/apex-mm/blob/main/docs/research.md">Read the study</a><a href="https://github.com/NiravTech22/apex-mm">GitHub</a></div>
+<p class="made-with">Python, PyTorch, reinforcement learning, SQLite</p>
+<p class="project-links"><a href="https://github.com/NiravTech22/apex-mm/blob/main/docs/research.md">Read the study</a> <a href="https://github.com/NiravTech22/apex-mm">Code</a></p>
 </div>
 </article>
-<article class="project-card feature-card" id="cuphead-ai">
+<article class="project" id="cuphead-ai">
 <a class="project-image cuphead" href="https://github.com/NiravTech22/cuphead-ai#experimental-evidence" aria-label="Explore Cuphead AI experiments">
 <img src="cuphead-ai-forest-follies.png" width="966" height="572" alt="Cuphead in the playable Forest Follies scene after autonomous navigation." decoding="async">
 </a>
 <div class="project-body">
-<header class="card-head">
-<div class="project-meta">
-<span>Machine learning / Visual control</span>
-<span class="status">Experimental</span>
-</div>
 <h3>Cuphead AI</h3>
-</header>
-<p>A game-playing agent that learns from visual observations, using a frozen V-JEPA encoder and episodic memory to guide its next action.</p>
-<div class="project-detail">
-<span>Progress</span>
-<p>Autonomously reached Forest Follies. Combat completion remains a research goal.</p>
-</div>
-<ul class="tags" aria-label="Technologies">
-<li>Python</li>
-<li>PyTorch</li>
-<li>V-JEPA</li>
-</ul>
-<div class="project-links">
-<a href="https://github.com/NiravTech22/cuphead-ai#experimental-evidence">Explore the experiments</a>
-<a href="https://github.com/NiravTech22/cuphead-ai">GitHub</a>
-</div>
+<p>An agent that plays Cuphead by looking at the game. A frozen V-JEPA encoder reads each frame, and a memory of past attempts helps pick the next move.</p>
+<p>It has reached Forest Follies on its own. It can't get through the combat yet.</p>
+<p class="made-with">Python, PyTorch, V-JEPA</p>
+<p class="project-links"><a href="https://github.com/NiravTech22/cuphead-ai#experimental-evidence">See the experiments</a> <a href="https://github.com/NiravTech22/cuphead-ai">Code</a></p>
 </div>
 </article>
-</div>
 </section>
-<section id="about" class="section about-grid" aria-labelledby="about-title">
-<div>
-<p class="eyebrow">A little context</p>
-<h2 id="about-title">I like making<br>the pieces work.</h2>
-</div>
+<section id="about" class="section split" aria-labelledby="about-title">
+<h2 id="about-title">About</h2>
 <div class="about-copy">
-<p>I'm studying Mechatronics and Robotics Engineering at Queen’s University. My work sits between hardware and software: robot integration, visual perception, and control.</p>
-<p>I care about clear interfaces, repeatable experiments, and understanding failure. That means looking beyond an individual model to the system around it.</p>
+<p>I study Mechatronics and Robotics Engineering at Queen’s. My work sits between hardware and software: getting robots put together, giving them cameras, and writing the code that controls them.</p>
 <dl class="skills">
 <div>
-<dt>Robotics &amp; control</dt>
+<dt>Robotics and control</dt>
 <dd>ROS 2, LeRobot, OpenCV, embedded systems</dd>
 </div>
 <div>
-<dt>Software &amp; learning</dt>
+<dt>Software and learning</dt>
 <dd>Python, C++, PyTorch, CUDA, Linux</dd>
 </div>
 </dl>
 </div>
 </section>
-<section id="timeline" class="section" aria-labelledby="experience-title">
-<div class="section-heading">
+<section id="timeline" class="section split" aria-labelledby="experience-title">
 <h2 id="experience-title">Experience</h2>
-<p>Building with a team.</p>
-</div>
+<div>
 <div class="experience-row">
 <div>
 <h3>CIBC</h3>
@@ -251,12 +172,10 @@
 <p>Built AI tools to support educational content development and collaborated with marketing and analyst teams.</p>
 </div>
 </div>
-</section>
-<section id="tech-blog" class="section writing" aria-labelledby="writing-title">
-<div class="section-heading">
-<h2 id="writing-title">Notes &amp; research</h2>
-<p>Thinking behind the work.</p>
 </div>
+</section>
+<section id="tech-blog" class="section split writing" aria-labelledby="writing-title">
+<h2 id="writing-title">Writing</h2>
 <ul class="writing-list">
 <li>
 <a href="article-safety-gate.html">Uncertainty, Not Prediction, Should Hold the Veto</a>
@@ -266,10 +185,6 @@
 <a href="article-pause-and-think.html">Three Things People Mean by "Pause and Think"</a>
 <span>August 2026</span>
 </li>
-</ul>
-<details>
-<summary>More writing</summary>
-<ul class="writing-list">
 <li>
 <a href="article-social-media-success.html">What Social Media Did to the Definition of Success</a>
 <span>August 2026</span>
@@ -291,16 +206,16 @@
 <span>January 2025</span>
 </li>
 </ul>
-</details>
 </section>
-<section id="contact" class="contact-section" aria-labelledby="contact-title">
-<p class="eyebrow">Have something in mind?</p>
-<h2 id="contact-title">Let’s build something<br>that works.</h2>
-<p>For engineering opportunities, project work, or a good technical conversation.</p>
+<section id="contact" class="section split contact-section" aria-labelledby="contact-title">
+<h2 id="contact-title">Contact</h2>
+<div>
+<p>Email me about engineering jobs, project work, or anything on this page.</p>
 <a class="contact-email" href="mailto:niravsawant22@gmail.com">niravsawant22@gmail.com</a>
 <div class="contact-links">
 <a href="https://www.linkedin.com/in/nirav-sawant-11b739300/">LinkedIn</a>
 <a href="https://github.com/NiravTech22">GitHub</a>
+</div>
 </div>
 </section>
 </main>
